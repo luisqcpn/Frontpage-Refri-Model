@@ -1,69 +1,46 @@
-# 🥤 Refri frontpage — Vitrine Interativa de Refrigerantes
+# 🥤 Soda Frontpage — Interactive Product Showcase
 
-Navegue entre sabores com animações suaves, desenvolvida com HTML, CSS e JavaScript puro.
+A product landing page that lets you browse soda flavours with smooth animations, built with plain HTML, CSS and JavaScript.
 
-## 🎯 Sobre o Projeto
+## Features
 
-O **Refri frontpage** é uma página web que exibe uma galeria de refrigerantes de forma visualmente atraente. O usuário pode navegar entre os sabores disponíveis através de botões de navegação, com animações de entrada para cada item.
+- Large product image for each flavour
+- **Previous** / **next** buttons to switch flavours
+- Entry animation on every change
+- Background colour themed to each flavour
+- Centred, responsive layout
 
-## ✨ Funcionalidades
+## Flavours
 
-- Exibição de refrigerantes com imagens em destaque
-- Navegação entre sabores com botões **anterior** e **próximo**
-- Animação de entrada suave ao trocar de sabor
-- Fundo com cor temática para cada sabor
-- Layout centralizado e responsivo
+| Flavour | Background |
+|---|---|
+| 🍓 Strawberry | Red `#EA3D41` |
+| 🥑 Avocado | Dark green `#2D5643` |
+| 🍊 Orange | Orange `#E7A043` |
 
-## 🍹 Sabores Disponíveis
+## Stack
 
-| Sabor | Cor de Fundo |
-|-------|-------------|
-| 🍓 Morango | Vermelho `#EA3D41` |
-| 🥑 Abacate | Verde escuro `#2D5643` |
-| 🍊 Laranja | Laranja `#E7A043` |
+- **HTML5** — page structure
+- **CSS3** — styling, `@keyframes` animations and CSS variables
+- **Vanilla JavaScript** — navigation logic
 
-## 🛠️ Tecnologias Utilizadas
-
-- **HTML5** — estrutura da página
-- **CSS3** — estilização, animações com `@keyframes` e variáveis CSS
-- **JavaScript (Vanilla)** — lógica de navegação entre os itens
-
-## 📁 Estrutura do Projeto
+## Project structure
 
 ```
-REFRI DEV/
-├── index.html       # Estrutura principal da página
-├── style.css        # Estilos e animações
-├── script.js        # Lógica de navegação
-└── img/
-    ├── Morango-refrigerante.png
-    ├── Morango-refrigerante-foregroundBlur.png
-    ├── Abacate-refrigerante.png
-    ├── Abacate-refrigerante-foregroundBlur.png
-    ├── Laranja-refrigerante.png
-    └── Laranja-refrigerante-foregroundBlur.png
+Frontpage-Refri-Model/
+├── index.html   # page structure
+├── style.css    # styles and animations
+├── script.js    # navigation logic
+└── img/         # product images (sharp + blurred foreground versions)
 ```
 
-## 🚀 Como Executar
+## Run
 
-1. Clone o repositório:
-   ```bash
-   git clone https://github.com/seu-usuario/refri-dev.git
-   ```
+```bash
+git clone https://github.com/luisqcpn/Frontpage-Refri-Model.git
+cd Frontpage-Refri-Model
+```
 
-2. Acesse a pasta do projeto:
-   ```bash
-   cd refri-dev
-   ```
+Open `index.html` in the browser (or use the **Live Server** extension in VS Code). No dependencies to install.
 
-3. Abra o arquivo `index.html` diretamente no navegador, ou use uma extensão como **Live Server** no VS Code.
-
-> Não é necessário instalar dependências — o projeto roda apenas com HTML, CSS e JavaScript puro.
-
-## 🖼️ Preview
-
-> Navegue entre os sabores usando os botões `<` e `>` nas laterais da tela.
-
-## 📄 Licença
-
-Este projeto está sob a licença MIT. Sinta-se livre para usar, modificar e distribuir.
+Use the `<` and `>` buttons on the sides of the screen to switch flavours.
